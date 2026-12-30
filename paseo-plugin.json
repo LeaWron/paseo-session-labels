@@ -1,0 +1,17 @@
+{
+  "id": "session-labels",
+  "media": [
+    "docs/session-labels-en.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.23.1"
+  },
+  "name": "Session Labels",
+  "description": "Tag individual agent sessions with colored labels and filter or group them per workspace or globally.",
+  "translations": {
+    "zh-CN": {
+      "name": "会话标签",
+      "description": "给单个 Agent 会话添加彩色标签，支持工作区内与跨工作区全局筛选、分组和快捷管理。"
+    }
+  }
+}

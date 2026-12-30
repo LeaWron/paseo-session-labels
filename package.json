@@ -1,0 +1,38 @@
+{
+  "name": "paseo-session-labels",
+  "private": true,
+  "version": "0.1.0",
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "docs/",
+    "index.client.ts",
+    "index.client.tsx",
+    "index.server.ts",
+    "index.server.tsx",
+    "client/",
+    "server/",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"*.ts*\" \"client/*.ts*\" \"shared/*.ts\" \"tests/*.ts\"",
+    "test": "tsx --test tests/labels.test.ts",
+    "lint": "prettier --check \"*.ts*\" \"client/*.ts*\" \"shared/*.ts\" \"tests/*.ts\""
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.23.1",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^20.9.0",
+    "@types/react": "~19.2.0",
+    "prettier": "^3.10.3",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:LeaWron/paseo-session-labels"
+}
